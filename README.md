@@ -15,7 +15,7 @@ Open `graph_hamiltonian_routes.ipynb` in VS Code with the Jupyter extension and 
 
 ## Sequence
 
-This is the third project in a three-part graph series.
+This is the third project in a four-part graph series.
 
 - Previous: [Graph Euler Routes](https://github.com/mbnshd2000/graph-euler-routes)
-- Earlier: [Graph Path Matrix](https://github.com/mbnshd2000/graph-path-matrix)
+- Next: [Graph Center Distance](https://github.com/mbnshd2000/graph-center-distance)
